@@ -1,0 +1,195 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: 'Montserrat', Arial, sans-serif;
+}
+
+#banner{
+    background-image: url("../images/banner_principal.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.banner-content{
+    text-align: center;
+}
+
+.logo img{
+    width: 420px; /* width indicado para telas maiores*/
+    max-width: 90%; /* max-width para adaptar em telas menores*/
+    margin-bottom: 60px;
+}
+
+#btReserve{
+    background-color: #ff6a00;
+    color: #fff;
+    border: none;
+    padding: 15px 40px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 30px;
+    cursor: pointer; /* altera o modelo do cursor*/
+    transition: 0.3s;
+}
+
+#btReserve:hover {
+    background-color: #e85d00;
+}
+
+#suites{
+    text-align: center;
+    margin: 80px auto;
+}
+
+#suites h1 {
+    font-size: 36px;
+    font-weight: 600;
+    margin-bottom: 60px;
+    color: #111;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+#suites h1::after {
+  content: "";    
+  width: 80px;
+  height: 3px;
+  background-color: rgb(255, 94, 0);
+margin: auto;
+margin-top: 15px;
+}
+
+
+.suites-container h2 {
+    font-size: 22px;
+    font-weight: 600;
+    margin: 20px 0 10px; /* top | left & right | bottom */
+    color: #111;
+}
+
+.suites-container p {
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.6;
+    color: #666;
+}
+
+.suites-container {
+    max-width: 1200px;
+    margin: 0 auto; /* "auto" o nevegador calcula automaticamente */
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.suites-container > div {
+    width: 300px;
+}
+
+.suites-container img {
+    width: 100%;
+    border-radius: 12px;
+}
+
+.suite-premium {
+    border: solid 2px;
+    padding:  20px ;
+    color: #e85d00;
+    border-radius: 10px;
+    margin: 0 40px;
+}
+.suite-essencial {
+    margin-top: 20px;
+}
+
+.suite-grandLuxe {
+    margin-top: 20px;
+}
+
+#sobre {
+    text-align: center;
+    margin: 80px auto;
+}
+
+.sobre-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.coracao {
+    display: flex;
+  margin: 0 50px;
+  margin-bottom: 50px;
+}
+
+.coracao img {
+    width: 500px;
+    border-radius: 15px;
+    margin-right: 40px;
+}
+
+.descricao-1 {
+padding: 70px;
+text-align: start;
+
+}
+
+.descricao-1 p {
+    font-size: larger;
+      line-height: 1.5 ;
+}
+
+.descricao-1::before {
+  content: "";
+  display: block;       
+  width: 60px;
+  height: 3px;
+  background-color: rgb(255, 94, 0);
+  margin-bottom: 12px; 
+}
+
+.conforto {
+ display: flex;
+  margin: 0 50px;
+  flex-direction: row-reverse;
+}
+
+.conforto img {
+    width: 500px;
+    border-radius: 15px;
+}
+
+.descricao-2 {
+
+text-align: start;
+ margin-right: 40px;
+}
+
+.descricao-2 p {
+      font-size: larger;
+      line-height: 1.5 ;
+       
+}
+
+
+
+.descricao-2::before {
+  content: "";
+  display: block;       
+  width: 60px;
+  height: 3px;
+  background-color: rgb(255, 94, 0);
+  margin-bottom: 12px; 
+}
